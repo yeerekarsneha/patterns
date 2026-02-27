@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patterns concept</title>
+</head>
+<body>
+
+<form action="./right.html">
+    <label for="phone">Phone Number:</label>
+    <input type="tel" 
+           id="phone" 
+           name="phone"
+           placeholder="enter number"
+            pattern="\+91\s[0-9]{10}"
+           title="Phone number must start with +91 followed by 10 digits"
+           required>
+    
+    <br><br>
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
